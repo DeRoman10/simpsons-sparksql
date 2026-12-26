@@ -1,0 +1,4 @@
+.venv/
+simpsons-files/
+.ipynb_checkpoints/
+__pycache__/
